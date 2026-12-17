@@ -1,19 +1,79 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>ShopBooks</title>
-	<link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Books | The Cozy Corner</title>
+    <meta name="description" content="Explore fantasy, romance, mystery, and cozy fiction at The Cozy Corner. Find a story for your next reading escape.">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .books-hero {
+            min-height: 310px;
+            display: flex;
+            align-items: center;
+            padding: 48px 8%;
+            color: #fffaf2;
+            background:
+                linear-gradient(90deg, rgba(22, 31, 24, .88), rgba(22, 31, 24, .30)),
+                url("images/shop-books-hero.jpg") center 50% / cover no-repeat;
+        }
+        .books-hero-content { max-width: 660px; }
+        .books-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.08;
+            margin: 12px 0;
+        }
+        .books-intro {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 44px 6% 16px;
+            text-align: center;
+        }
+        .books-intro h2, .books-note h2 { color: #34483a; }
+        .book-category-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 26px;
+            padding: 28px 6% 64px;
+        }
+        .book-category-card {
+            overflow: hidden;
+            background: #fffaf2;
+            border: 1px solid #b49a65;
+            border-radius: 6px;
+        }
+        .book-category-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+        .book-category-content { padding: 22px 24px 26px; }
+        .book-category-content h3 { color: #34483a; margin: 0 0 9px; }
+        .book-category-content p { margin: 0 0 18px; }
+        .books-note {
+            padding: 42px 8%;
+            text-align: center;
+            background: #e9e0d2;
+        }
+        .books-note p { max-width: 760px; margin: 0 auto 18px; }
+        .catalog-note {
+            font-size: .92rem;
+            opacity: .85;
+            margin-top: 12px !important;
+        }
+        @media (max-width: 720px) {
+            .book-category-grid { grid-template-columns: 1fr; }
+            .books-hero { min-height: 250px; padding: 40px 6%; }
+        }
+    </style>
 </head>
-
+<body>
     <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
-
+        <a href="index.html" class="logo">The Cozy Corner</a>
         <nav class="main-nav">
             <a href="index.html">Home</a>
-            <a href="shop-books.html">Shop Books</a>
+            <a href="shop-books.html" aria-current="page">Shop Books</a>
             <a href="bookish-goods.html">Bookish Goods</a>
             <a href="cozy-living.html">Cozy Living</a>
             <a href="collections.html">Collections</a>
@@ -21,13 +81,79 @@
             <a href="about.html">About Us</a>
             <a href="contact.html">Contact</a>
         </nav>
-
         <div class="header-actions">
             <a href="account.html">My Account</a>
             <a href="cart.html">Cart</a>
         </div>
     </header>
-	
+
+    <main>
+        <section class="books-hero">
+            <div class="books-hero-content">
+                <p class="eyebrow">YOUR NEXT STORY STARTS HERE</p>
+                <h1>Find Your Next Favorite Read</h1>
+                <p>Wander through magical worlds, heartfelt romances, curious mysteries, and comforting stories.</p>
+            </div>
+        </section>
+
+        <section class="books-intro">
+            <h2>Stories for Every Kind of Escape</h2>
+            <p>Whether you crave an epic adventure or a quiet, feel-good read, there is always another story waiting to be discovered.</p>
+        </section>
+
+        <section class="book-category-grid" aria-label="Book categories">
+            <article class="book-category-card">
+                <img src="images/books-fantasy.jpg" alt="Ornate fantasy books with a small dragon figurine and candlelight">
+                <div class="book-category-content">
+                    <h3>Fantasy &amp; Romantasy</h3>
+                    <p>Explore enchanted kingdoms, legendary creatures, hidden magic, and sweeping adventures.</p>
+                    <a href="collections.html" class="button">Explore Fantasy</a>
+                </div>
+            </article>
+
+            <article class="book-category-card">
+                <img src="images/books-romance.jpg" alt="Romantic vintage books decorated with deep red roses and candlelight">
+                <div class="book-category-content">
+                    <h3>Romance</h3>
+                    <p>Find heartfelt stories, unforgettable connections, and characters worth rooting for.</p>
+                    <a href="collections.html" class="button">Explore Romance</a>
+                </div>
+            </article>
+
+            <article class="book-category-card">
+                <img src="images/books-mystery.jpg" alt="Antique books, magnifying glass, and candlelit mystery-reader desk">
+                <div class="book-category-content">
+                    <h3>Mystery &amp; Suspense</h3>
+                    <p>For curious minds and readers who love a clever puzzle, a twist, or a little intrigue.</p>
+                    <a href="collections.html" class="button">Explore Mystery</a>
+                </div>
+            </article>
+
+            <article class="book-category-card">
+                <img src="images/books-cozy-reads.jpg" alt="Warm mug, candle, soft knitted blanket, and books in a cozy reading nook">
+                <div class="book-category-content">
+                    <h3>Cozy &amp; Feel-Good Reads</h3>
+                    <p>Settle into gentle escapes and comforting stories made for a slower afternoon.</p>
+                    <a href="collections.html" class="button">Explore Cozy Reads</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="books-note">
+            <h2>Not Sure Where to Start?</h2>
+            <p>Browse our themed collections to find a shelf that matches your mood, or reach out and tell us what kind of story you love.</p>
+            <a href="collections.html" class="button">Browse Collections</a>
+            <p class="catalog-note">The Cozy Corner is a portfolio storefront concept. Category links demonstrate the browsing experience; a live product catalog and checkout have not been connected.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 The Cozy Corner. All rights reserved.</p>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </footer>
+</body>
+</html>
 <body>
 </body>
 </html>
