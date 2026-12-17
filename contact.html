@@ -1,33 +1,124 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Contact</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | The Cozy Corner</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .contact-page { color:#34483a; background:#f4efe6; }
+    .contact-hero { display:grid; grid-template-columns:1.05fr .95fr; gap:2rem; align-items:center; max-width:1150px; margin:3rem auto; padding:0 1.5rem; }
+    .contact-hero img { width:100%; height:390px; object-fit:cover; border-radius:8px; box-shadow:0 12px 28px #1d2b2250; }
+    .contact-eyebrow { color:#92784b; text-transform:uppercase; letter-spacing:.18em; font-size:.78rem; font-weight:bold; }
+    .contact-page h1,.contact-page h2 { font-family:Georgia,serif; color:#34483a; }
+    .contact-page h1 { font-size:clamp(2.4rem,5vw,4rem); line-height:1.08; margin:.5rem 0 1rem; }
+    .contact-page h2 { font-size:1.8rem; }
+    .contact-intro { max-width:650px; line-height:1.8; }
+    .contact-content { max-width:1050px; margin:2rem auto 4rem; padding:0 1.5rem; display:grid; grid-template-columns:1fr 1.2fr; gap:2rem; }
+    .contact-card { background:#fffdf8; border:1px solid #dfd4c1; border-radius:8px; padding:2rem; box-shadow:0 8px 22px #34483a12; }
+    .contact-card p { line-height:1.7; }
+    .contact-detail { border-top:1px solid #e6ddcf; padding-top:1rem; margin-top:1rem; }
+    .contact-detail strong { display:block; color:#92784b; margin-bottom:.25rem; }
+    .contact-form { display:grid; gap:1rem; }
+    .contact-form label { display:grid; gap:.4rem; font-weight:600; color:#34483a; }
+    .contact-form input,.contact-form textarea,.contact-form select { width:100%; box-sizing:border-box; border:1px solid #cfc4b2; border-radius:4px; padding:.8rem; background:#fff; color:#29372d; font:inherit; }
+    .contact-form textarea { min-height:145px; resize:vertical; }
+    .contact-form button { border:0; border-radius:4px; padding:.9rem 1.4rem; background:#34483a; color:#f4efe6; font:inherit; cursor:pointer; justify-self:start; }
+    .contact-form button:hover { background:#26372c; }
+    .form-note { font-size:.88rem; color:#6b6b60; }
+    .contact-faq { max-width:1050px; margin:0 auto 4rem; padding:0 1.5rem; }
+    .contact-faq-inner { background:#e9e1d4; border-left:4px solid #b49a65; padding:1.5rem 2rem; border-radius:4px; }
+    @media(max-width:760px) { .contact-hero,.contact-content { grid-template-columns:1fr; } .contact-hero img { height:280px; } .contact-card { padding:1.4rem; } }
+  </style>
 </head>
+<body class="contact-page">
+  <header class="site-header">
+    <a href="index.html" class="logo">The Cozy Corner</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop-books.html">Shop Books</a>
+      <a href="bookish-goods.html">Bookish Goods</a>
+      <a href="cozy-living.html">Cozy Living</a>
+      <a href="collections.html">Collections</a>
+      <a href="new-arrivals.html">New Arrivals</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="account.html">My Account</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
 
-    <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
+  <main>
+    <section class="contact-hero">
+      <div>
+        <span class="contact-eyebrow">A note to our readers</span>
+        <h1>We'd love to hear from you.</h1>
+        <p class="contact-intro">Have a question, a book recommendation, or simply want to say hello? Pull up a chair and send us a note. The Cozy Corner is always happy to hear from fellow readers.</p>
+      </div>
+      <img src="images/contact-hero.png" alt="A warmly lit vintage writing desk with books, a journal, a candle, and a green mug">
+    </section>
 
-        <nav class="main-nav">
-            <a href="index.html">Home</a>
-            <a href="shop-books.html">Shop Books</a>
-            <a href="bookish-goods.html">Bookish Goods</a>
-            <a href="cozy-living.html">Cozy Living</a>
-            <a href="collections.html">Collections</a>
-            <a href="new-arrivals.html">New Arrivals</a>
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-            <a href="account.html">My Account</a>
-            <a href="cart.html">Cart</a>
+    <section class="contact-content">
+      <aside class="contact-card">
+        <span class="contact-eyebrow">Get in touch</span>
+        <h2>Let's connect</h2>
+        <p>Whether you're looking for your next favorite read or have a question about the shop, we'd be delighted to hear from you.</p>
+        <div class="contact-detail">
+          <strong>General questions</strong>
+          <p>Use the message form and tell us what you'd like to know.</p>
         </div>
-    </header>
-	
-<body>
+        <div class="contact-detail">
+          <strong>Find us online</strong>
+          <p>Social media links can be added here when your Cozy Corner accounts are ready.</p>
+        </div>
+        <div class="contact-detail">
+          <strong>A little reminder</strong>
+          <p>This website is currently a portfolio project, so the contact details and form are demonstration content.</p>
+        </div>
+      </aside>
+
+      <section class="contact-card">
+        <span class="contact-eyebrow">Send a message</span>
+        <h2>Write us a note</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-message').hidden=false;">
+          <label for="contact-name">Your name
+            <input id="contact-name" name="name" type="text" placeholder="Name" required>
+          </label>
+          <label for="contact-email">Email address
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" required>
+          </label>
+          <label for="contact-subject">Subject
+            <select id="contact-subject" name="subject">
+              <option>General question</option>
+              <option>Book recommendation</option>
+              <option>Website feedback</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label for="contact-message">Your message
+            <textarea id="contact-message" name="message" placeholder="Write your message here..." required></textarea>
+          </label>
+          <button type="submit">Send Message</button>
+          <p class="form-note">Demo form only: messages are not sent or stored. A form service or backend would be needed to receive submissions.</p>
+          <p id="form-message" class="form-note" role="status" hidden>Thank you for trying the demo! This form is a visual portfolio feature and does not send messages.</p>
+        </form>
+      </section>
+    </section>
+
+    <section class="contact-faq">
+      <div class="contact-faq-inner">
+        <span class="contact-eyebrow">Before you go</span>
+        <h2>A cozy little FAQ</h2>
+        <p><strong>Need help choosing a book?</strong> Explore our Collections page for reading moods and genres.</p>
+        <p><strong>Looking for something cozy?</strong> Visit Bookish Goods and Cozy Living for reader-inspired finds and inspiration.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Cozy Corner · A little place for readers to feel at home.</p>
+  </footer>
 </body>
 </html>
