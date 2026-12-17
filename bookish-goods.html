@@ -1,33 +1,165 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>bookish-goods</title>
-<link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookish Goods | The Cozy Corner</title>
+    <meta name="description" content="Discover cozy accessories, thoughtful gifts, and bookish essentials at The Cozy Corner.">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .goods-hero {
+            min-height: 285px;
+            display: flex;
+            align-items: center;
+            padding: 48px 8%;
+            color: #fffaf2;
+            background:
+                linear-gradient(90deg, rgba(24, 31, 24, .78), rgba(24, 31, 24, .25)),
+                url("images/bookish-hero.jpg") center 48% / cover no-repeat;
+        }
+        .goods-hero-content { max-width: 620px; }
+        .goods-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.08;
+            margin: 12px 0;
+        }
+        .goods-intro {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 42px 6% 12px;
+            text-align: center;
+        }
+        .goods-intro h2 { color: #34483a; margin-bottom: 8px; }
+        .goods-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 24px;
+            padding: 28px 5% 64px;
+        }
+        .goods-card {
+            overflow: hidden;
+            background: #fffaf2;
+            border: 1px solid #b49a65;
+            border-radius: 6px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+        }
+        .goods-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1.2 / 1;
+            object-fit: cover;
+        }
+        .goods-card-content {
+            padding: 18px 16px 22px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .goods-card h3 { color: #34483a; margin: 0 0 8px; }
+        .goods-card p { margin: 0 0 18px; }
+        .goods-card .button { margin-top: auto; }
+        .goods-note {
+            padding: 38px 8%;
+            text-align: center;
+            background: #e9e0d2;
+        }
+        .goods-note h2 { color: #34483a; }
+        .goods-note p { max-width: 720px; margin: 0 auto; }
+        @media (max-width: 1000px) {
+            .goods-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 600px) {
+            .goods-grid { grid-template-columns: 1fr; padding-left: 6%; padding-right: 6%; }
+            .goods-hero { min-height: 250px; padding: 40px 6%; }
+        }
+    </style>
 </head>
-
+<body>
     <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
-
+        <a href="index.html" class="logo">The Cozy Corner</a>
         <nav class="main-nav">
             <a href="index.html">Home</a>
             <a href="shop-books.html">Shop Books</a>
-            <a href="bookish-goods.html">Bookish Goods</a>
+            <a href="bookish-goods.html" aria-current="page">Bookish Goods</a>
             <a href="cozy-living.html">Cozy Living</a>
             <a href="collections.html">Collections</a>
             <a href="new-arrivals.html">New Arrivals</a>
             <a href="about.html">About Us</a>
             <a href="contact.html">Contact</a>
         </nav>
-
         <div class="header-actions">
             <a href="account.html">My Account</a>
             <a href="cart.html">Cart</a>
         </div>
     </header>
-	
-<body>
+
+    <main>
+        <section class="goods-hero">
+            <div class="goods-hero-content">
+                <p class="eyebrow">LITTLE TREASURES FOR READERS</p>
+                <h1>Bookish Goods</h1>
+                <p>Thoughtful finds to make every reading moment feel a little more magical.</p>
+            </div>
+        </section>
+
+        <section class="goods-intro">
+            <h2>For the Readers, the Dreamers, and the Book Lovers</h2>
+            <p>From charming accessories to cozy essentials, explore the little extras that celebrate your love of books.</p>
+        </section>
+
+        <section class="goods-grid" aria-label="Bookish goods categories">
+            <article class="goods-card">
+                <img src="images/reading-accessories.jpg" alt="Decorative bookmark resting on vintage books">
+                <div class="goods-card-content">
+                    <h3>Reading Accessories</h3>
+                    <p>Bookmarks, book sleeves, reading journals, and thoughtful touches for your next chapter.</p>
+                    <a href="contact.html" class="button">Explore Accessories</a>
+                </div>
+            </article>
+
+            <article class="goods-card">
+                <img src="images/bookish-gifts.jpg" alt="Cozy candle and mug arranged with books">
+                <div class="goods-card-content">
+                    <h3>Bookish Gifts</h3>
+                    <p>Candles, mugs, and charming gifts for the readers in your life.</p>
+                    <a href="contact.html" class="button">Find a Gift</a>
+                </div>
+            </article>
+
+            <article class="goods-card">
+                <img src="images/bookish-apparel.jpg" alt="Canvas book tote bag displayed in a cozy bookshop">
+                <div class="goods-card-content">
+                    <h3>Bookish Apparel</h3>
+                    <p>Tote bags, shirts, and reader-inspired items to show off your bookish side.</p>
+                    <a href="contact.html" class="button">Browse Apparel</a>
+                </div>
+            </article>
+
+            <article class="goods-card">
+                <img src="images/reading-essentials.jpg" alt="Cozy reading nook accessories with books and a candle">
+                <div class="goods-card-content">
+                    <h3>Reading Essentials</h3>
+                    <p>Little extras to make your favorite reading nook feel like your own.</p>
+                    <a href="cozy-living.html" class="button">Discover More</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="goods-note">
+            <h2>A Little Something for Your Next Chapter</h2>
+            <p>Whether you are treating yourself or finding a gift for a fellow book lover, we hope these ideas add a little more comfort and magic to your reading time.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 The Cozy Corner. All rights reserved.</p>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </footer>
 </body>
 </html>
+	
+
