@@ -1,15 +1,189 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>My Account</title>
-	<link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | The Cozy Corner</title>
+
+    <!-- Main website stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Page-specific styles -->
+    <style>
+        .account-page {
+            background: #f4efe6;
+            color: #34483a;
+        }
+
+        .account-main {
+            max-width: 1100px;
+            margin: 3rem auto 4rem;
+            padding: 0 1.5rem;
+        }
+
+        .account-hero {
+            max-width: 720px;
+            margin: 0 auto 2.5rem;
+            text-align: center;
+        }
+
+        .account-eyebrow {
+            color: #92784b;
+            font-size: 0.78rem;
+            font-weight: bold;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .account-page h1,
+        .account-page h2 {
+            color: #34483a;
+            font-family: Georgia, serif;
+        }
+
+        .account-page h1 {
+            margin: 0.55rem 0 1rem;
+            font-size: clamp(2.4rem, 5vw, 3.7rem);
+        }
+
+        .account-page h2 {
+            margin: 0.4rem 0 1rem;
+            font-size: 1.8rem;
+        }
+
+        .account-page p {
+            line-height: 1.7;
+        }
+
+        .account-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
+            gap: 1.5rem;
+        }
+
+        .account-card {
+            padding: 2rem;
+            border: 1px solid #dfd4c1;
+            border-radius: 8px;
+            background: #fffdf8;
+            box-shadow: 0 8px 22px #34483a12;
+        }
+
+        .account-form {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .account-form label {
+            display: grid;
+            gap: 0.4rem;
+            font-weight: 600;
+        }
+
+        .account-form input {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #cfc4b2;
+            border-radius: 4px;
+            background: #fff;
+            color: #29372d;
+            font: inherit;
+        }
+
+        .account-button {
+            padding: 0.85rem 1.2rem;
+            border: 0;
+            border-radius: 4px;
+            background: #34483a;
+            color: #f4efe6;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .account-button:hover {
+            background: #26372c;
+        }
+
+        .account-link {
+            color: #80683e;
+            text-decoration: underline;
+        }
+
+        .account-note {
+            color: #6b6b60;
+            font-size: 0.88rem;
+        }
+
+        .account-message {
+            margin: 0.5rem 0 0;
+            padding: 0.8rem;
+            border-left: 3px solid #b49a65;
+            border-radius: 3px;
+            background: #eee7da;
+        }
+
+        .account-history {
+            margin-top: 1.5rem;
+        }
+
+        .order-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-top: 1px solid #e6ddcf;
+        }
+
+        .order-row span:last-child {
+            color: #92784b;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .account-perks {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .perk {
+            padding: 1rem;
+            border-radius: 6px;
+            background: #e9e1d4;
+            text-align: center;
+        }
+
+        .perk strong {
+            display: block;
+            margin-bottom: 0.35rem;
+            font-family: Georgia, serif;
+        }
+
+        /* Responsive layout for smaller screens */
+        @media (max-width: 760px) {
+            .account-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .account-card {
+                padding: 1.4rem;
+            }
+
+            .account-perks {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
+<body class="account-page">
+
+    <!-- Website header and navigation -->
     <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
+        <a href="index.html" class="logo">The Cozy Corner</a>
 
         <nav class="main-nav">
             <a href="index.html">Home</a>
@@ -23,11 +197,193 @@
         </nav>
 
         <div class="header-actions">
-            <a href="account.html">My Account</a>
+            <a href="my-account.html" aria-current="page">My Account</a>
             <a href="cart.html">Cart</a>
         </div>
     </header>
-	
-<body>
+
+    <!-- Main account page content -->
+    <main class="account-main">
+
+        <!-- Welcome section -->
+        <section class="account-hero">
+            <span class="account-eyebrow">Your little reading corner</span>
+            <h1>Welcome back, book lover.</h1>
+            <p>
+                Sign in to keep your favorite finds close, or create an account
+                to make your next visit to The Cozy Corner feel a little more
+                like home.
+            </p>
+        </section>
+
+        <!-- Sign-in and account creation forms -->
+        <div class="account-grid">
+
+            <!-- Existing customer sign-in -->
+            <section class="account-card">
+                <span class="account-eyebrow">Already part of the story?</span>
+                <h2>Sign In</h2>
+
+                <form
+                    class="account-form"
+                    onsubmit="event.preventDefault(); document.getElementById('signin-message').hidden = false;"
+                >
+                    <label for="signin-email">
+                        Email address
+                        <input
+                            id="signin-email"
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+                    </label>
+
+                    <label for="signin-password">
+                        Password
+                        <input
+                            id="signin-password"
+                            name="password"
+                            type="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </label>
+
+                    <button class="account-button" type="submit">
+                        Sign In
+                    </button>
+
+                    <a class="account-link" href="#account-help">
+                        Forgot your password?
+                    </a>
+
+                    <p
+                        id="signin-message"
+                        class="account-message"
+                        role="status"
+                        hidden
+                    >
+                        This is a portfolio demonstration. Sign-in is not
+                        connected to a real customer account.
+                    </p>
+                </form>
+            </section>
+
+            <!-- New customer account registration -->
+            <section class="account-card">
+                <span class="account-eyebrow">New to The Cozy Corner?</span>
+                <h2>Create an Account</h2>
+
+                <form
+                    class="account-form"
+                    onsubmit="event.preventDefault(); document.getElementById('create-message').hidden = false;"
+                >
+                    <label for="create-name">
+                        Your name
+                        <input
+                            id="create-name"
+                            name="name"
+                            type="text"
+                            placeholder="Your name"
+                            required
+                        >
+                    </label>
+
+                    <label for="create-email">
+                        Email address
+                        <input
+                            id="create-email"
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+                    </label>
+
+                    <label for="create-password">
+                        Create a password
+                        <input
+                            id="create-password"
+                            name="password"
+                            type="password"
+                            placeholder="Choose a password"
+                            required
+                        >
+                    </label>
+
+                    <button class="account-button" type="submit">
+                        Create Account
+                    </button>
+
+                    <p
+                        id="create-message"
+                        class="account-message"
+                        role="status"
+                        hidden
+                    >
+                        Thanks for exploring! Account creation is a visual
+                        demo and does not save your information.
+                    </p>
+                </form>
+            </section>
+        </div>
+
+        <!-- Order history preview -->
+        <section class="account-card account-history">
+            <span class="account-eyebrow">A little account preview</span>
+            <h2>Your Orders</h2>
+
+            <p>
+                Once customer accounts are connected, this is where readers
+                will be able to revisit their recent purchases and order details.
+            </p>
+
+            <div class="order-row">
+                <span>
+                    <strong>Recent orders</strong><br>
+                    <small>Order history will appear here.</small>
+                </span>
+                <span>Coming soon</span>
+            </div>
+
+            <p id="account-help" class="account-note">
+                Password recovery will be available when account functionality
+                is connected.
+            </p>
+        </section>
+
+        <!-- Account benefits -->
+        <section class="account-perks" aria-label="Account benefits">
+            <div class="perk">
+                <strong>Keep Your Favorites</strong>
+                <span>Save books and bookish finds for later.</span>
+            </div>
+
+            <div class="perk">
+                <strong>Follow Your Orders</strong>
+                <span>Review order updates in one place.</span>
+            </div>
+
+            <div class="perk">
+                <strong>More Cozy Discoveries</strong>
+                <span>Find new reads and seasonal favorites.</span>
+            </div>
+        </section>
+
+        <!-- Portfolio project functionality notice -->
+        <p class="account-note" style="margin-top: 1.5rem; text-align: center;">
+            Portfolio demo: account registration, sign-in, password recovery,
+            and order history are not connected to a backend. Do not enter real
+            passwords or personal information.
+        </p>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+        <p>The Cozy Corner · A little place for readers to feel at home.</p>
+    </footer>
+
 </body>
 </html>
