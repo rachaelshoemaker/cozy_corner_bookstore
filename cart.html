@@ -1,15 +1,172 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Cart</title>
-	<link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | The Cozy Corner</title>
+
+    <!-- Main website stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Cart page styles -->
+    <style>
+        .cart-page {
+            background: #f4efe6;
+            color: #34483a;
+        }
+
+        .cart-main {
+            max-width: 1100px;
+            margin: 3rem auto 4rem;
+            padding: 0 1.5rem;
+        }
+
+        .cart-heading {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .cart-eyebrow {
+            color: #92784b;
+            font-size: 0.78rem;
+            font-weight: bold;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .cart-page h1,
+        .cart-page h2 {
+            color: #34483a;
+            font-family: Georgia, serif;
+        }
+
+        .cart-page h1 {
+            margin: 0.55rem 0 0.8rem;
+            font-size: clamp(2.4rem, 5vw, 3.7rem);
+        }
+
+        .cart-page h2 {
+            margin: 0 0 0.8rem;
+            font-size: 1.8rem;
+        }
+
+        .cart-page p {
+            line-height: 1.7;
+        }
+
+        .cart-panel {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            border: 1px solid #dfd4c1;
+            border-radius: 8px;
+            background: #fffdf8;
+            box-shadow: 0 8px 22px #34483a12;
+            text-align: center;
+        }
+
+        .cart-icon {
+            display: grid;
+            width: 82px;
+            height: 82px;
+            margin: 0 auto 1.5rem;
+            place-items: center;
+            border: 1px solid #d8c9ae;
+            border-radius: 50%;
+            background: #eee7da;
+            color: #80683e;
+            font-family: Georgia, serif;
+            font-size: 2.3rem;
+        }
+
+        .cart-message {
+            max-width: 520px;
+            margin: 0 auto 1.5rem;
+            color: #62665b;
+        }
+
+        .cart-button {
+            display: inline-block;
+            padding: 0.9rem 1.5rem;
+            border: 1px solid #34483a;
+            border-radius: 4px;
+            background: #34483a;
+            color: #f4efe6;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .cart-button:hover {
+            background: #26372c;
+        }
+
+        .cart-suggestions {
+            margin-top: 2rem;
+        }
+
+        .cart-suggestions h2 {
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .suggestion-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .suggestion-card {
+            padding: 1.4rem;
+            border: 1px solid #dfd4c1;
+            border-radius: 6px;
+            background: #e9e1d4;
+            text-align: center;
+        }
+
+        .suggestion-card h3 {
+            margin: 0 0 0.5rem;
+            color: #34483a;
+            font-family: Georgia, serif;
+            font-size: 1.2rem;
+        }
+
+        .suggestion-card p {
+            margin: 0 0 0.8rem;
+            color: #62665b;
+            font-size: 0.95rem;
+        }
+
+        .suggestion-card a {
+            color: #80683e;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .cart-note {
+            margin-top: 2rem;
+            color: #6b6b60;
+            font-size: 0.88rem;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .cart-panel {
+                padding: 2rem 1.25rem;
+            }
+
+            .suggestion-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
+<body class="cart-page">
+
+    <!-- Website header and navigation -->
     <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
+        <a href="index.html" class="logo">The Cozy Corner</a>
 
         <nav class="main-nav">
             <a href="index.html">Home</a>
@@ -23,11 +180,77 @@
         </nav>
 
         <div class="header-actions">
-            <a href="account.html">My Account</a>
-            <a href="cart.html">Cart</a>
+            <a href="my-account.html">My Account</a>
+            <a href="cart.html" aria-current="page">Cart</a>
         </div>
     </header>
-	
-<body>
+
+    <!-- Main cart content -->
+    <main class="cart-main">
+
+        <!-- Page introduction -->
+        <section class="cart-heading">
+            <span class="cart-eyebrow">Your reading treasures</span>
+            <h1>Your Cart</h1>
+            <p>A little space for the things you love.</p>
+        </section>
+
+        <!-- Empty cart message -->
+        <section class="cart-panel" aria-labelledby="empty-cart-heading">
+            <div class="cart-icon" aria-hidden="true">♡</div>
+
+            <span class="cart-eyebrow">Nothing tucked away just yet</span>
+            <h2 id="empty-cart-heading">Your cart is waiting for a good read.</h2>
+
+            <p class="cart-message">
+                It looks like you haven't added anything to your cart.
+                Explore the shelves, discover a new favorite, and come back
+                when you've found something you love.
+            </p>
+
+            <a class="cart-button" href="shop-books.html">
+                Browse the Books
+            </a>
+        </section>
+
+        <!-- Suggested places to browse -->
+        <section class="cart-suggestions" aria-labelledby="suggestions-heading">
+            <h2 id="suggestions-heading">A few places to wander</h2>
+
+            <div class="suggestion-grid">
+                <article class="suggestion-card">
+                    <h3>Find Your Next Read</h3>
+                    <p>Explore stories for every mood and reading season.</p>
+                    <a href="shop-books.html">Shop Books</a>
+                </article>
+
+                <article class="suggestion-card">
+                    <h3>Browse Bookish Goods</h3>
+                    <p>Discover thoughtful little extras for book lovers.</p>
+                    <a href="bookish-goods.html">Explore Goods</a>
+                </article>
+
+                <article class="suggestion-card">
+                    <h3>Explore Collections</h3>
+                    <p>Browse hand-picked shelves by genre and mood.</p>
+                    <a href="collections.html">View Collections</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Portfolio project notice -->
+        <p class="cart-note">
+            Portfolio demonstration: this cart is a visual page only.
+            Shopping cart updates, checkout, and payments are not connected
+            to an e-commerce system.
+        </p>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+        <p>The Cozy Corner · A little place for readers to feel at home.</p>
+    </footer>
+
 </body>
 </html>
