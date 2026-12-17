@@ -1,33 +1,165 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Collections</title>
-<link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | The Cozy Corner</title>
+    <meta name="description" content="Explore thoughtfully themed book collections at The Cozy Corner, from magical fantasy worlds to cozy reads.">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .collections-hero {
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            padding: 48px 8%;
+            color: #fffaf2;
+            background:
+                linear-gradient(90deg, rgba(22, 31, 24, .88), rgba(22, 31, 24, .32)),
+                url("images/collections-hero.jpg") center 48% / cover no-repeat;
+        }
+        .collections-hero-content { max-width: 650px; }
+        .collections-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.08;
+            margin: 12px 0;
+        }
+        .collections-intro {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 44px 6% 16px;
+            text-align: center;
+        }
+        .collections-intro h2 { color: #34483a; margin-bottom: 8px; }
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 26px;
+            padding: 28px 6% 64px;
+        }
+        .collection-card {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            overflow: hidden;
+            background: #fffaf2;
+            border: 1px solid #b49a65;
+            border-radius: 6px;
+            min-height: 260px;
+        }
+        .collection-card img {
+            width: 100%;
+            height: 100%;
+            min-height: 260px;
+            object-fit: cover;
+        }
+        .collection-card-content {
+            padding: 24px 22px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .collection-card h3 { color: #34483a; margin: 0 0 10px; }
+        .collection-card p { margin: 0 0 20px; }
+        .collection-card .button { margin-top: auto; }
+        .collection-note {
+            padding: 42px 8%;
+            text-align: center;
+            background: #e9e0d2;
+        }
+        .collection-note h2 { color: #34483a; }
+        .collection-note p { max-width: 760px; margin: 0 auto; }
+        @media (max-width: 900px) {
+            .collection-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .collection-card { grid-template-columns: 1fr; }
+            .collection-card img { min-height: 220px; max-height: 260px; }
+            .collection-card-content { padding: 20px; }
+            .collections-hero { min-height: 250px; padding: 40px 6%; }
+        }
+    </style>
 </head>
-
+<body>
     <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
-
+        <a href="index.html" class="logo">The Cozy Corner</a>
         <nav class="main-nav">
             <a href="index.html">Home</a>
             <a href="shop-books.html">Shop Books</a>
             <a href="bookish-goods.html">Bookish Goods</a>
             <a href="cozy-living.html">Cozy Living</a>
-            <a href="collections.html">Collections</a>
+            <a href="collections.html" aria-current="page">Collections</a>
             <a href="new-arrivals.html">New Arrivals</a>
             <a href="about.html">About Us</a>
             <a href="contact.html">Contact</a>
         </nav>
-
         <div class="header-actions">
             <a href="account.html">My Account</a>
             <a href="cart.html">Cart</a>
         </div>
     </header>
-	
-<body>
+
+    <main>
+        <section class="collections-hero">
+            <div class="collections-hero-content">
+                <p class="eyebrow">GATHERED FOR EVERY KIND OF READER</p>
+                <h1>Explore Our Collections</h1>
+                <p>Thoughtfully themed shelves for every mood, daydream, and reading adventure.</p>
+            </div>
+        </section>
+
+        <section class="collections-intro">
+            <h2>A Collection for Every Chapter</h2>
+            <p>Some days call for a world of magic. Others call for a tender love story or a familiar, comforting read. Find the collection that fits your mood.</p>
+        </section>
+
+        <section class="collection-grid" aria-label="Book collections">
+            <article class="collection-card">
+                <img src="images/collection-fantasy.jpg" alt="Ornate fantasy books with ivy, candlelight, and a small dragon figurine">
+                <div class="collection-card-content">
+                    <h3>Fantasy &amp; Romantasy</h3>
+                    <p>Step into enchanted realms, daring quests, ancient secrets, and unforgettable characters.</p>
+                    <a href="shop-books.html" class="button">Explore the Magic</a>
+                </div>
+            </article>
+
+            <article class="collection-card">
+                <img src="images/collection-romance.jpg" alt="Romantic vintage books with roses and candlelight">
+                <div class="collection-card-content">
+                    <h3>Romance &amp; Heartfelt Reads</h3>
+                    <p>For stories filled with emotion, meaningful connections, and a little hope.</p>
+                    <a href="shop-books.html" class="button">Find a Love Story</a>
+                </div>
+            </article>
+
+            <article class="collection-card">
+                <img src="images/collection-dark-academia.jpg" alt="Antique books, candlelight, and an old-fashioned study">
+                <div class="collection-card-content">
+                    <h3>Dark Academia</h3>
+                    <p>Discover atmospheric reads inspired by old libraries, hidden knowledge, and mystery.</p>
+                    <a href="shop-books.html" class="button">Enter the Study</a>
+                </div>
+            </article>
+
+            <article class="collection-card">
+                <img src="images/collection-cozy-reads.jpg" alt="A warm mug, candle, knitted blanket, and books in a cozy reading nook">
+                <div class="collection-card-content">
+                    <h3>Cozy &amp; Comfort Reads</h3>
+                    <p>Settle in with gentle escapes and comforting stories for a quiet afternoon.</p>
+                    <a href="shop-books.html" class="button">Get Comfortable</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="collection-note">
+            <h2>Your Next Favorite Shelf Is Waiting</h2>
+            <p>Browse by mood, follow your curiosity, and let a new story find its way into your reading list.</p>
+            <a href="shop-books.html" class="button">Browse All Books</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 The Cozy Corner. All rights reserved.</p>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </footer>
 </body>
 </html>
