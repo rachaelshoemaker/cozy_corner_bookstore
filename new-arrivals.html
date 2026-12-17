@@ -1,33 +1,59 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>New Arrivals</title>
-	<link rel="stylesheet" href="css/styles.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Arrivals | The Cozy Corner</title>
+<meta name="description" content="Discover fresh reading inspiration and bookish finds at The Cozy Corner.">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+.arrivals-hero{min-height:310px;display:flex;align-items:center;padding:48px 8%;color:#fffaf2;background:linear-gradient(90deg,rgba(22,31,24,.88),rgba(22,31,24,.30)),url("images/new-arrivals-hero.jpg") center 48%/cover no-repeat}
+.arrivals-hero-content{max-width:650px}
+.arrivals-hero h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.08;margin:12px 0}
+.arrivals-intro{max-width:820px;margin:0 auto;padding:44px 6% 16px;text-align:center}
+.arrivals-intro h2,.arrivals-note h2{color:#34483a}
+.arrival-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:28px 6% 64px}
+.arrival-card{overflow:hidden;background:#fffaf2;border:1px solid #b49a65;border-radius:6px}
+.arrival-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.arrival-card-content{padding:22px 24px 26px}
+.arrival-card h3{color:#34483a;margin:0 0 9px}
+.arrival-card p{margin:0 0 18px}
+.arrival-label{display:inline-block;margin-bottom:10px;color:#806b3e;font-size:.78rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase}
+.arrivals-note{padding:42px 8%;text-align:center;background:#e9e0d2}
+.arrivals-note p{max-width:760px;margin:0 auto 18px}
+.catalog-note{font-size:.92rem;opacity:.85;margin-top:14px!important}
+@media(max-width:720px){.arrival-grid{grid-template-columns:1fr}.arrivals-hero{min-height:250px;padding:40px 6%}}
+</style>
 </head>
-	
-    <header class="site-header">
-        <a href="index.html" class="logo">
-            The Cozy Corner
-        </a>
-
-        <nav class="main-nav">
-            <a href="index.html">Home</a>
-            <a href="shop-books.html">Shop Books</a>
-            <a href="bookish-goods.html">Bookish Goods</a>
-            <a href="cozy-living.html">Cozy Living</a>
-            <a href="collections.html">Collections</a>
-            <a href="new-arrivals.html">New Arrivals</a>
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-            <a href="account.html">My Account</a>
-            <a href="cart.html">Cart</a>
-        </div>
-    </header>
-	
 <body>
+<header class="site-header">
+<a href="index.html" class="logo">The Cozy Corner</a>
+<nav class="main-nav">
+<a href="index.html">Home</a><a href="shop-books.html">Shop Books</a>
+<a href="bookish-goods.html">Bookish Goods</a><a href="cozy-living.html">Cozy Living</a>
+<a href="collections.html">Collections</a><a href="new-arrivals.html" aria-current="page">New Arrivals</a>
+<a href="about.html">About Us</a><a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions"><a href="account.html">My Account</a><a href="cart.html">Cart</a></div>
+</header>
+<main>
+<section class="arrivals-hero"><div class="arrivals-hero-content">
+<p class="eyebrow">FRESH FINDS FOR YOUR BOOKSHELF</p>
+<h1>New Arrivals</h1>
+<p>A little something new for your next quiet afternoon, late-night chapter, or reading adventure.</p>
+</div></section>
+<section class="arrivals-intro">
+<h2>Fresh Inspiration for Your Reading List</h2>
+<p>Take a look at a few of the themes and discoveries finding their way into The Cozy Corner. There is always room for one more story.</p>
+</section>
+<section class="arrival-grid" aria-label="New arrival highlights">
+<article class="arrival-card"><img src="images/arrival-fantasy.jpg" alt="Ornate fantasy books with celestial gold details and candlelight"><div class="arrival-card-content"><span class="arrival-label">New to the shelves</span><h3>Fantasy Worlds to Discover</h3><p>Explore richly imagined worlds, hidden magic, ancient secrets, and adventures that stay with you.</p><a href="collections.html" class="button">Explore Fantasy</a></div></article>
+<article class="arrival-card"><img src="images/arrival-romance.jpg" alt="Vintage books arranged with deep red roses and warm candlelight"><div class="arrival-card-content"><span class="arrival-label">Reader favorites</span><h3>Romance &amp; Heartfelt Stories</h3><p>Find emotional journeys, memorable characters, and stories full of warmth and connection.</p><a href="collections.html" class="button">Explore Romance</a></div></article>
+<article class="arrival-card"><img src="images/arrival-mystery.jpg" alt="Antique books, old key, and hourglass in a candlelit library"><div class="arrival-card-content"><span class="arrival-label">For curious minds</span><h3>Mystery &amp; Intrigue</h3><p>For readers who love atmospheric settings, puzzling clues, and a touch of the unexpected.</p><a href="shop-books.html" class="button">Browse Books</a></div></article>
+<article class="arrival-card"><img src="images/arrival-cozy.jpg" alt="Cozy reading scene with a botanical mug, knitted blanket, books, and candlelight"><div class="arrival-card-content"><span class="arrival-label">A little comfort</span><h3>Cozy Reading Essentials</h3><p>Make reading time feel extra special with comforting details and bookish inspiration.</p><a href="bookish-goods.html" class="button">Explore Bookish Goods</a></div></article>
+</section>
+<section class="arrivals-note"><h2>Keep an Eye on the Shelves</h2><p>There is always something new to discover. Browse the collections and find a story or little treasure that feels just right.</p><a href="shop-books.html" class="button">Browse All Books</a><p class="catalog-note">The Cozy Corner is a portfolio storefront concept. These are themed highlights rather than live inventory; product listings and checkout have not been connected.</p></section>
+</main>
+<footer class="site-footer"><p>&copy; 2026 The Cozy Corner. All rights reserved.</p><a href="faq.html">FAQ</a><a href="contact.html">Contact Us</a></footer>
 </body>
 </html>
