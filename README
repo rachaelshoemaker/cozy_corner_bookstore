@@ -1,69 +1,71 @@
 # The Cozy Corner Bookstore
 
-A cozy, bookstore-inspired website designed around a love of books, reading, and comfortable living.
+A bookstore-inspired website concept built with HTML and CSS, featuring a warm, moody aesthetic influenced by dark academia, independent bookstores, and cozy reading spaces.
 
-The Cozy Corner was created as a web development project to explore website design, layout, navigation, and visual branding. The design uses a warm, moody aesthetic inspired by dark academia, cozy reading spaces, and independent bookstores.
+**[Visit the Live Website](https://rachaelshoemaker.github.io/cozy_corner_bookstore/)**
 
-**Live Website:** https://rachaelshoemaker.github.io/cozy_corner_bookstore/
+---
 
-## Project Overview
+## Overview
 
-The goal of this project was to create an inviting online bookstore experience where visitors can explore books, bookish accessories, and cozy lifestyle products.
+The Cozy Corner Bookstore is a front-end web development project designed to create an inviting online bookstore experience. The concept brings together books, reading accessories, and cozy lifestyle products through a cohesive visual design.
 
-The website features a dark forest-green and warm brown color palette, classic typography, and bookstore-inspired imagery to create a welcoming atmosphere.
+The website uses a forest-green and warm brown color palette, classic typography, and carefully selected imagery to create a distinctive bookstore identity.
 
-## Features
+## Key Features
 
-- Custom bookstore branding and visual design.
-- Navigation organized around bookstore categories.
-- Homepage featuring a welcoming hero section.
-- Book and bookish merchandise categories.
-- Dedicated sections for collections and new arrivals.
-- About Us and Contact navigation.
-- Responsive website layout.
+- Custom bookstore branding and visual identity
+- Homepage with a welcoming hero section
+- Organized navigation for bookstore categories
+- Dedicated sections for book collections and new arrivals
+- Book and bookish merchandise categories
+- About and Contact sections
+- Responsive layouts for different screen sizes
 
-## Technologies Used
+## Technologies
 
-- HTML5
-- CSS3
-- GitHub Pages
+| Technology | Application |
+|---|---|
+| HTML5 | Page structure and content |
+| CSS3 | Layout, styling, and responsive design |
+| GitHub Pages | Website hosting and deployment |
 
-## Design Inspiration
+## Design Direction
 
-The visual direction was inspired by:
+The visual identity draws inspiration from:
 
-- Dark academia aesthetics.
-- Independent bookstores and cozy reading spaces.
-- Warm, earthy color palettes.
-- Classic book typography and vintage-inspired design.
+- Dark academia and vintage bookstore aesthetics
+- Independent bookstores and curated reading spaces
+- Earthy, muted color palettes
+- Traditional book typography
+- Warm, inviting interior design
 
-## What I Learned
+## Development Highlights
 
-Working on this project helped me develop my skills in:
+This project provided practical experience with:
 
-- Structuring webpages with HTML.
-- Styling layouts and components with CSS.
-- Creating consistent visual branding.
-- Organizing website navigation.
-- Working with images and background styling.
-- Designing layouts for different screen sizes.
-- Publishing and maintaining a website using GitHub Pages.
+- Building structured webpages using semantic HTML
+- Creating consistent layouts and styling with CSS
+- Developing a cohesive visual identity
+- Organizing navigation and content sections
+- Working with images and background styling
+- Applying responsive design principles
+- Deploying and maintaining a website through GitHub Pages
 
-## Future Improvements
+## Future Development
 
 Potential enhancements include:
 
-- Expanding individual book and product pages.
-- Adding additional interactive features.
-- Improving shopping and browsing functionality.
-- Continuing to refine the mobile experience.
+- Expanding individual book and product detail pages
+- Adding interactive browsing features
+- Improving shopping-related functionality
+- Further refining the mobile experience
 
-## About the Project
+## Project Links
 
-The Cozy Corner Bookstore is an independent web development project created to combine my interest in books and design with my growing web development skills.
+- **Live Website:** https://rachaelshoemaker.github.io/cozy_corner_bookstore/
+- **Source Code:** https://github.com/rachaelshoemaker/cozy_corner_bookstore
 
-**Created by:** Rachael Shoemaker
+---
 
-**GitHub:** https://github.com/rachaelshoemaker
-
-**Live Project:** https://rachaelshoemaker.github.io/cozy_corner_bookstore/
+*An independent web development project combining an interest in books, visual design, and front-end development.*
