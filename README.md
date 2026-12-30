@@ -1,4 +1,4 @@
-# *The Cozy Corner Bookstore*
+# The Cozy Corner Bookstore
 
 A bookstore-inspired website concept built with HTML and CSS, featuring a warm, moody aesthetic influenced by dark academia, independent bookstores, and cozy reading spaces.
 
