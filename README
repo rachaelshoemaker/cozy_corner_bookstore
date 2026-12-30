@@ -1,4 +1,4 @@
-The Cozy Corner Bookstore
+# *The Cozy Corner Bookstore*
 
 A bookstore-inspired website concept built with HTML and CSS, featuring a warm, moody aesthetic influenced by dark academia, independent bookstores, and cozy reading spaces.
 
@@ -6,13 +6,13 @@ A bookstore-inspired website concept built with HTML and CSS, featuring a warm, 
 
 ---
 
-Overview
+## Overview
 
 The Cozy Corner Bookstore is a front-end web development project designed to create an inviting online bookstore experience. The concept brings together books, reading accessories, and cozy lifestyle products through a cohesive visual design.
 
 The website uses a forest-green and warm brown color palette, classic typography, and carefully selected imagery to create a distinctive bookstore identity.
 
- Key Features
+## Key Features
 
 - Custom bookstore branding and visual identity
 - Homepage with a welcoming hero section
@@ -22,7 +22,7 @@ The website uses a forest-green and warm brown color palette, classic typography
 - About and Contact sections
 - Responsive layouts for different screen sizes
 
-Technologies
+## Technologies
 
 | Technology | Application |
 |---|---|
@@ -30,7 +30,7 @@ Technologies
 | CSS3 | Layout, styling, and responsive design |
 | GitHub Pages | Website hosting and deployment |
 
- Design Direction
+## Design Direction
 
 The visual identity draws inspiration from:
 
@@ -40,7 +40,7 @@ The visual identity draws inspiration from:
 - Traditional book typography
 - Warm, inviting interior design
 
- Development Highlights
+## Development Highlights
 
 This project provided practical experience with:
 
@@ -52,7 +52,7 @@ This project provided practical experience with:
 - Applying responsive design principles
 - Deploying and maintaining a website through GitHub Pages
 
- Future Development
+## Future Development
 
 Potential enhancements include:
 
@@ -61,7 +61,7 @@ Potential enhancements include:
 - Improving shopping-related functionality
 - Further refining the mobile experience
 
- Project Links
+## Project Links
 
 - **Live Website:** https://rachaelshoemaker.github.io/cozy_corner_bookstore/
 - **Source Code:** https://github.com/rachaelshoemaker/cozy_corner_bookstore
